@@ -1,4 +1,4 @@
-# pdf_viewer
+# OpenDoc pdf_viewer
 
 A new Flutter project.
 
