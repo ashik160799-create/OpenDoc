@@ -1,0 +1,21 @@
+APP NAME : OpenDoc – PDF, Word & Office Viewer
+SHORT DESCRIPTION (80 chars)
+Fast, offline document viewer. Open PDF, Word, Excel & PPT files easily.
+
+FULL DESCRIPTION
+OpenDoc – PDF, Word & Office Viewer is a fast, lightweight, and powerful document viewer designed to open all major file formats in one place.
+
+With OpenDoc, you can easily open and view PDF, Word, Excel, PowerPoint, text, and image files stored on your device—no internet required.
+
+Key Features:
+✔ Open PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX
+✔ Supports images (JPG, PNG)
+✔ Fast and smooth performance
+✔ Offline access
+✔ Simple and clean interface
+✔ Easy file browsing
+✔ Lightweight and secure
+
+Keywords: PDF viewer, document reader, office viewer, word reader, excel viewer, ppt viewer, open documents, file reader.
+
+OpenDoc is designed for students, professionals, and anyone who needs a simple and reliable document viewer.
